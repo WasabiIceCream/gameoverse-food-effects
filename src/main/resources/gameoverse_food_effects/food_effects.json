@@ -6213,6 +6213,14 @@
     "seconds": 6
    }
   ],
+  "kaleidoscope_cookery:apple_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "minecraft:luck",
+    "probability": 1.0,
+    "seconds": 25
+   }
+  ],
   "kaleidoscope_cookery:bamboo_tube_rice": [
    {
     "amplifier": 0,
@@ -6461,6 +6469,30 @@
     "seconds": 540
    }
   ],
+  "kaleidoscope_cookery:candied_apple_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "minecraft:luck",
+    "probability": 1.0,
+    "seconds": 540
+   }
+  ],
+  "kaleidoscope_cookery:candied_caterpillar_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "minecraft:nausea",
+    "probability": 1.0,
+    "seconds": 10
+   }
+  ],
+  "kaleidoscope_cookery:candied_chorus_fruit_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "enderscape:low_gravity",
+    "probability": 1.0,
+    "seconds": 540
+   }
+  ],
   "kaleidoscope_cookery:candied_potato": [
    {
     "amplifier": 0,
@@ -6473,6 +6505,14 @@
     "effect": "gameoverse_food_effects:steadfast",
     "probability": 1.0,
     "seconds": 540
+   }
+  ],
+  "kaleidoscope_cookery:candied_sweet_berry_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "gameoverse_food_effects:keen",
+    "probability": 1.0,
+    "seconds": 495
    }
   ],
   "kaleidoscope_cookery:chicken_and_mushroom_stew": [
@@ -6513,6 +6553,14 @@
     "effect": "enderscape:low_gravity",
     "probability": 1.0,
     "seconds": 472
+   }
+  ],
+  "kaleidoscope_cookery:chorus_fruit_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "enderscape:low_gravity",
+    "probability": 1.0,
+    "seconds": 25
    }
   ],
   "kaleidoscope_cookery:cold_roasted_meat": [
@@ -6945,6 +6993,14 @@
     "effect": "gameoverse_food_effects:keen",
     "probability": 1.0,
     "seconds": 180
+   }
+  ],
+  "kaleidoscope_cookery:glow_berry_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "minecraft:night_vision",
+    "probability": 1.0,
+    "seconds": 20
    }
   ],
   "kaleidoscope_cookery:golden_salad": [
@@ -7601,6 +7657,14 @@
     "effect": "minecraft:strength",
     "probability": 1.0,
     "seconds": 540
+   }
+  ],
+  "kaleidoscope_cookery:sweet_berry_skewer": [
+   {
+    "amplifier": 0,
+    "effect": "gameoverse_food_effects:keen",
+    "probability": 1.0,
+    "seconds": 20
    }
   ],
   "kaleidoscope_cookery:tea_egg": [
